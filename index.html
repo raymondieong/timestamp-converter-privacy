@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="How the Timestamp Converter Chrome extension handles webpage content, calculator inputs, and preferences.">
+  <title>Privacy Policy | Timestamp Converter</title>
+  <style>
+    :root { color-scheme: light dark; font: 1rem/1.65 system-ui, sans-serif; }
+    body { margin: 0; background: light-dark(#f8f8f4, #151e19); color: light-dark(#172b23, #edf4ec); }
+    main { max-width: 44rem; margin: 0 auto; padding: clamp(1.25rem, 5vw, 4rem); }
+    header { padding-bottom: 1.5rem; border-bottom: 1px solid light-dark(#d8dfd7, #35453b); }
+    h1 { margin: 0; font-size: clamp(2rem, 5vw, 3rem); line-height: 1.15; }
+    h2 { margin: 2rem 0 .5rem; font-size: 1.25rem; }
+    p { margin: .5rem 0 1rem; }
+    .updated { margin: .6rem 0 0; color: light-dark(#53635a, #aabcb0); }
+    a { color: light-dark(#245e49, #acd9bd); text-underline-offset: .18em; }
+  </style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Timestamp Converter Privacy Policy</h1>
+    <p class="updated">Last updated <time datetime="2026-12-02">December 2, 2026</time></p>
+  </header>
+  <p>Timestamp Converter is a Chrome extension that detects timestamps on webpages and lets you convert and compare dates and times. The extension processes this information in your browser.</p>
+  <h2>Webpage content and site access</h2>
+  <p>On web pages where Chrome grants site access, the extension reads rendered text and visible time elements to find timestamps. It uses the page host to label the popup and uses matches to show conversions, display tooltips, and locate and highlight timestamps. Automatic detection can run while the popup is closed. Scan results are kept in memory for the page and are not saved as a browsing history.</p>
+  <h2>Calculator, preferences, and clipboard</h2>
+  <p>The extension uses your browser’s local time zone and your chosen time zones for conversions. Time zone and display-format preferences are stored in this Chrome profile. Calculator inputs and conversion state are held in Chrome’s session storage so they can be restored when you reopen the popup during the same browser session. Chrome clears session storage when the browser restarts. When you choose to copy a value, the extension writes that value to your clipboard.</p>
+  <h2>Data sharing and Chrome Web Store Limited Use</h2>
+  <p>The extension does not transmit webpage content, detected timestamps, calculator inputs, or preferences to the developer or third parties. It does not use accounts, analytics, telemetry, or advertising. Timestamp Converter’s use of information obtained through Chrome APIs complies with the <a href="https://developer.chrome.com/docs/webstore/program-policies/policies">Chrome Web Store User Data Policy</a>, including its Limited Use requirements.</p>
+  <h2>Your choices</h2>
+  <p>You can manage which sites the extension can access in Chrome’s extension settings. Restricting site access limits automatic detection and tooltips. Closing the browser ends the calculator session. Removing the extension clears its saved preferences from that Chrome profile.</p>
+  <h2>Hosting and contact</h2>
+  <p>This policy is hosted on GitHub Pages. GitHub may process normal hosting requests under the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a>. This page has no analytics or tracking scripts. For privacy questions, contact the maintainer through the <a href="https://github.com/raymondieong/timestamp-converter-privacy/issues">policy repository’s issue tracker</a>. Issues are public. Leave out private URLs, webpage content, or personal information.</p>
+</main>
+</body>
+</html>
